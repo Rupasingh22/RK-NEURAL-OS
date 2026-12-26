@@ -45,7 +45,7 @@ jobs:
       DATABASE_URL: postgresql+asyncpg://rk_neural:ci_test_password@127.0.0.1:5432/rk_neural_os_test
       TEST_DATABASE_URL: postgresql+asyncpg://rk_neural:ci_test_password@127.0.0.1:5432/rk_neural_os_test
       JWT_SECRET_KEY: ci-only-secret-key-at-least-32-chars-long
-      APP_ENV: testing
+      APP_ENV: development      
     defaults:
       run:
         working-directory: backend
